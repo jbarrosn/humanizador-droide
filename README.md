@@ -165,9 +165,20 @@ Un reporte de detector es un indicio, no una prueba. Lo que decide un comité es
 
 ## Si te sirvió
 
-Este proyecto es libre, sin publicidad y sin registro. Si te ahorró tiempo, podés invitarme un café: [☕ PayPal](https://paypal.me/BarrosNaranjo)
+<div align="center">
 
-No hace falta. El código va a estar igual.
+Este proyecto es libre, sin publicidad y sin registro.<br>
+Si te ahorró tiempo:
+
+<br>
+
+[![Invitame un café](https://img.shields.io/badge/Invitame_un_caf%C3%A9-0f766e?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/BarrosNaranjo)
+
+<br>
+
+<sub>No hace falta. El código va a estar igual.</sub>
+
+</div>
 
 ---
 
