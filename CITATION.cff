@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+title: "humanizador-droide: humanizador de texto académico en español con control de integridad"
+message: "Si usas este protocolo o su auditor en un trabajo, cita esta versión."
+type: software
+authors:
+  - family-names: "Barros"
+    given-names: "Jhon"
+version: "26"
+date-released: "2026-11-27"
+license: MIT
+repository-code: "https://github.com/jbarrosn/humanizador-droide"
+keywords:
+  - escritura académica
+  - español
+  - detección de IA
+  - integridad de datos
+  - humanizador
+abstract: >-
+  Protocolo de reescritura en cuatro pasadas con un control automático que
+  verifica que la reescritura no perdió ni inventó cifras, nombres, fechas ni
+  citas. Incluye un auditor métrico de variación y especificidad.
