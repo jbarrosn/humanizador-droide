@@ -163,6 +163,14 @@ Un reporte de detector es un indicio, no una prueba. Lo que decide un comité es
 
 ---
 
+## Proyecto hermano
+
+Esto trabaja la **superficie** del texto. Para el **fondo** de la escritura narrativa (qué se cuenta, desde dónde, con qué decisiones), está [**escritura-narrativa-humana**](https://github.com/jbarrosn/escritura-narrativa-humana): 37 reglas derivadas de StoryScope (COLM 2026) para que un cuento no parezca escrito por el promedio de cinco modelos.
+
+Se complementan: aquel no puede arreglar un párrafo que no dice nada, y este no puede arreglar una historia mal concebida.
+
+---
+
 ## Si te sirvió
 
 <div align="center">
